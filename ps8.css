@@ -1,0 +1,25 @@
+div{
+    background-color:black;
+    height:330px;
+    width:100px;
+}
+#div1{
+    height: 100px;
+    width:100px;
+    border-radius:50% ;
+    background-color:red;
+    margin-bottom:10px;
+}
+#div2{
+    height: 100px;
+    width:100px;
+    border-radius:50% ;
+    background-color:orange;
+    margin-bottom:10px;
+}
+#div3{
+    height: 100px;
+    width:100px;
+    border-radius:50% ;
+    background-color:green;
+}

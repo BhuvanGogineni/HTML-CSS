@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    border:0;
+}
+#navbar{
+    height=60px;
+    background-color:black;
+    border-style:double;
+    border-color:white;
+    border-width:3px;
+}
+#logo{
+    color:brown;
+    padding-right:100px;
+    font-size:25px;
+}
+a{
+    color:white;
+    padding-right:100px;
+    text-decoration:none;
+}
+button{
+    background-color:orange;
+    color:white;
+}
+#div1{
+height: 720px;
+}
+.div2{
+height: 100px;
+width: 100px;
+display: inline-block;
+border:2px solid;
+
+
+}
+footer{
+    background-color: black;
+    color:white;
+    text-align: center;
+}

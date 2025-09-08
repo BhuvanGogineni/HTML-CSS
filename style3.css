@@ -1,0 +1,12 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: hotpink;
+    border:2px solid black;
+    border-radius:13px;
+    /* To CREATE CIRCLES IN CSS WE NEED TO USE BORDER RADIUS=50% */
+}
+#div2{
+    border-radius:50%;
+    text-align:center;
+}

@@ -1,0 +1,30 @@
+body{
+    text-align: center;
+}
+div{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border:2px solid black;
+}
+#div1{
+    height: 200px;
+    width: 800px;
+    display: flex;
+    flex-direction: row-reverse;
+}
+#div2{
+    background-color: aqua;
+}
+#div3{
+    background-color: chocolate;
+}
+#div4{
+    background-color: deepskyblue;
+}
+#div5{
+    background-color: red;
+}
+#div6{
+    background-color: lawngreen;
+}
